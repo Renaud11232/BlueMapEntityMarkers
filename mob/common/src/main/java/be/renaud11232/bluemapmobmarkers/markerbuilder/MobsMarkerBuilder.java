@@ -38,6 +38,7 @@ public class MobsMarkerBuilder extends SimpleMarkerBuilder<Mob> {
         register(Evoker.class, new EvokerMarkerBuilder(getAPI(), getConfiguration()));
         register(Fox.class, new FoxMarkerBuilder(getAPI(), getConfiguration()));
         register(Frog.class, new FrogMarkerBuilder(getAPI(), getConfiguration()));
+        register(Frostbite.class, new FrostbiteMarkerBuilder(getAPI(), getConfiguration()));
         register(Ghast.class, new GhastMarkerBuilder(getAPI(), getConfiguration()));
         register(Giant.class, new GiantMarkerBuilder(getAPI(), getConfiguration()));
         register(GlowSquid.class, new GlowSquidMarkerBuilder(getAPI(), getConfiguration()));

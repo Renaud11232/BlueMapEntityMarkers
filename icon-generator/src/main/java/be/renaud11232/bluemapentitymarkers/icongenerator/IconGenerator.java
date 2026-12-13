@@ -47,6 +47,7 @@ public class IconGenerator {
                 new EvokerTextureConverter(),
                 new FoxTextureConverter(),
                 new FrogTextureConverter(),
+                new FrostbiteTextureConverter(),
                 new GhastTextureConverter(),
                 new GiantTextureConverter(),
                 new GlowSquidTextureConverter(),

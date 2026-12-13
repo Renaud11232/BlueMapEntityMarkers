@@ -97,6 +97,7 @@ public class FabricMobConverter implements EntityConverter<Mob, be.renaud11232.b
             case Evoker evoker -> new FabricEvoker(evoker);
             case Fox fox -> new FabricFox(fox);
             case Frog frog -> new FabricFrog(frog);
+            case Frostbite frostbite -> new FabricFrostbite(frostbite);
             case Ghast ghast -> new FabricGhast(ghast);
             case Giant giant -> new FabricGiant(giant);
             case GlowSquid glowSquid -> new FabricGlowSquid(glowSquid);

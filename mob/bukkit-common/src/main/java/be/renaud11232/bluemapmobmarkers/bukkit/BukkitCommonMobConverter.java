@@ -35,6 +35,7 @@ public abstract class BukkitCommonMobConverter implements EntityConverter<Mob, b
             case Evoker evoker -> new BukkitEvoker(evoker);
             case Fox fox -> new BukkitFox(fox);
             case Frog frog -> new BukkitFrog(frog);
+            case Frostbite frostbite -> new BukkitFrostbite(frostbite);
             case Ghast ghast -> new BukkitGhast(ghast);
             case Giant giant -> new BukkitGiant(giant);
             case GlowSquid glowSquid -> new BukkitGlowSquid(glowSquid);

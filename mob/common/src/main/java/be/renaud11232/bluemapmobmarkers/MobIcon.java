@@ -95,6 +95,8 @@ public class MobIcon {
     public static final Icon FROG_TEMPERATE = new SimpleIcon("assets/bluemap-mob-markers/img/frog/frog_temperate.png", new Vector2i(12, 12));
     public static final Icon FROG_WARM = new SimpleIcon("assets/bluemap-mob-markers/img/frog/frog_Warm.png", new Vector2i(12, 12));
     public static final Icon FROG_COLD = new SimpleIcon("assets/bluemap-mob-markers/img/frog/frog_cold.png", new Vector2i(12, 12));
+    public static final Icon FROSTBITE = new SimpleIcon("assets/bluemap-mob-markers/img/frostbite/frostbite.png", new Vector2i(12, 12));
+    public static final Icon FROSTBITE_BABY = new SimpleIcon("assets/bluemap-mob-markers/img/frostbite/frostbite_baby.png", new Vector2i(12, 12));
     public static final Icon GHAST = new SimpleIcon("assets/bluemap-mob-markers/img/ghast.png", new Vector2i(12, 12));
     public static final Icon GIANT = new SimpleIcon("assets/bluemap-mob-markers/img/giant.png", new Vector2i(12, 12));
     public static final Icon GLOW_SQUID = new SimpleIcon("assets/bluemap-mob-markers/img/glow_squid/glow_squid.png", new Vector2i(12, 12));

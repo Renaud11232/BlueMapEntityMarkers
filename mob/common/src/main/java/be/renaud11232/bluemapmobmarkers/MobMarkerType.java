@@ -31,6 +31,7 @@ public enum MobMarkerType implements MarkerType {
     EVOKER,
     FOX,
     FROG,
+    FROSTBITE,
     GHAST,
     GIANT,
     GLOW_SQUID,
