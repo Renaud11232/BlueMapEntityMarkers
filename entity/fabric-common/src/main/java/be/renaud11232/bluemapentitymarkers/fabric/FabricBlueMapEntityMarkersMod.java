@@ -29,9 +29,7 @@ public abstract class FabricBlueMapEntityMarkersMod<SOURCE_ENTITY_TYPE> extends 
                 if (lastUpdateTick == 0) {
                     module.update();
                 }
-                if (++lastUpdateTick >= 200) {
-                    lastUpdateTick = 0;
-                }
+                lastUpdateTick = (lastUpdateTick + 1) % 200;
             }
         });
         saveDefaultConfig();
