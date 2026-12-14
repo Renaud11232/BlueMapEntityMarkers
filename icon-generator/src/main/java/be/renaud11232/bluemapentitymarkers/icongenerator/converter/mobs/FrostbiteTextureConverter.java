@@ -9,9 +9,11 @@ import java.util.regex.Pattern;
 
 public class FrostbiteTextureConverter extends TextureConverter {
     public FrostbiteTextureConverter() {
-        registerTextureConversion((texture, icon) -> {
-            BufferedImage face = texture.getSubimage(8, 8, 8, 8);
+        registerTexturesConversion((textures, icon) -> {
+            BufferedImage face = textures.get(0).getSubimage(8, 8, 8, 8);
+            BufferedImage faceOuterLayer = textures.get(1).getSubimage(8, 8, 8, 8);
             icon.drawImage(face, 0, 0, face.getWidth() * 4, face.getHeight() * 4, null);
+            icon.drawImage(faceOuterLayer, 0, 0, faceOuterLayer.getWidth() * 4, faceOuterLayer.getHeight() * 4, null);
         });
         registerTextureConversion((texture, icon) -> {
             BufferedImage face = texture.getSubimage(9, 9, 6, 6);
@@ -23,7 +25,7 @@ public class FrostbiteTextureConverter extends TextureConverter {
     protected List<Map.Entry<List<Pattern>, List<String>>> getConversions() {
         return List.of(
                 Map.entry(
-                        List.of(Pattern.compile("^frostbite\\.png$")),
+                        List.of(Pattern.compile("^frostbite\\.png$"), Pattern.compile("^frostbite_outer_layer\\.png$")),
                         List.of("frostbite.png")
                 ),
                 Map.entry(
